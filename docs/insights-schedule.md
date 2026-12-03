@@ -4,9 +4,9 @@
 
 ## Status
 
-- **Published:** 54
+- **Published:** 55
 - **Scheduled (not yet drafted):** 74
-- **Unscheduled backlog:** -52
+- **Unscheduled backlog:** -53
 - **Total planned across all pillars:** 76
 
 First scheduled date: `2026-06-02`. Last: `2027-02-11`.
@@ -138,7 +138,7 @@ First scheduled date: `2026-06-02`. Last: `2027-02-11`.
 - **Tue Nov 17** &mdash; *Spindle Diagnostics & Repair Decisions* &mdash; [Spindle Drawbar Diagnostics: Hold-Down Force Decay](../src/content/insights/spindle-diagnostics/spindle-drawbar-diagnostics.md) ✓
 - **Thu Nov 19** &mdash; *CNC Control Systems* &mdash; [Fanuc Series 0 to 0i: Upgrade Reality](../src/content/insights/cnc-control-systems/fanuc-series-0-to-0i-upgrade.md) ✓
 
-### Week of Nov 23, 2026
+### Week of Nov 23, 2026 &mdash; *past*
 
 - **Tue Nov 24** &mdash; *Way Covers Engineering* &mdash; [Z-Axis Covers: Gravity, Drag, and Design Choices](../src/content/insights/way-covers-engineering/z-axis-cover-design.md) ✓
 - **Thu Nov 26** &mdash; *Field Service & Logistics (Midwest)* &mdash; [North Platte and Western Nebraska: Longest-Haul Work](../src/content/insights/field-service-logistics/north-platte-regional-context.md) ✓
@@ -161,7 +161,7 @@ First scheduled date: `2026-06-02`. Last: `2027-02-11`.
 ### Week of Dec 21, 2026
 
 - **Tue Dec 22** &mdash; *Spindle Diagnostics & Repair Decisions* &mdash; [Handheld Vibration Analysis for Shop Owners](../src/content/insights/spindle-diagnostics/vibration-analysis-handheld.md) ✓
-- **Thu Dec 24** &mdash; *CNC Control Systems* &mdash; [PLC Ladder Logic Faults in CNC Machines](../src/content/insights/cnc-control-systems/ladder-logic-faults.md)
+- **Thu Dec 24** &mdash; *CNC Control Systems* &mdash; [PLC Ladder Logic Faults in CNC Machines](../src/content/insights/cnc-control-systems/ladder-logic-faults.md) ✓
 
 ### Week of Dec 28, 2026
 
@@ -223,7 +223,7 @@ _16 published &middot; 0 scheduled &middot; 0 unscheduled (of 16 total)._
 
 ### CNC Control Systems
 
-_10 published &middot; 5 scheduled &middot; 0 unscheduled (of 15 total)._
+_11 published &middot; 4 scheduled &middot; 0 unscheduled (of 15 total)._
 
 - ✓ **2026-06-02** &mdash; ~~Mazatrol Matrix vs. Smooth: When to Upgrade~~ (published)
 - ✓ **2026-06-18** &mdash; ~~Fanuc Alarm 401: Causes and Recovery~~ (published)
@@ -235,9 +235,9 @@ _10 published &middot; 5 scheduled &middot; 0 unscheduled (of 15 total)._
 - ✓ **2026-11-03** &mdash; ~~Control or Mechanical? The Diagnostic Logic~~ (published)
 - ✓ **2026-11-19** &mdash; ~~Fanuc Series 0 to 0i: Upgrade Reality~~ (published)
 - ✓ **2026-12-08** &mdash; ~~Encoder Feedback Faults: Control or Mechanical?~~ (published)
+- ✓ **2026-12-24** &mdash; ~~PLC Ladder Logic Faults in CNC Machines~~ (published)
 - ◯ `2026-07-21` &mdash; Siemens 840D vs. 840Dsl: What's Different
 - ◯ `2026-08-06` &mdash; Okuma OSP-P200 to P300: Practical Impact
-- ◯ `2026-12-24` &mdash; PLC Ladder Logic Faults in CNC Machines
 - ◯ `2027-01-12` &mdash; Heidenhain iTNC 530 vs. TNC640: Real-World Differences
 - ◯ `2027-01-28` &mdash; Why Your Control May Be the Limiting Factor
 
