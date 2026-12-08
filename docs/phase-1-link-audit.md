@@ -4,11 +4,11 @@ Scanned every `<a href>` in every HTML file under `public/` and resolved each li
 
 ## Totals
 
-- **Total `<a href>` links scanned:** 22866
-- **Resolved to a real file:** 19446
+- **Total `<a href>` links scanned:** 22935
+- **Resolved to a real file:** 19507
 - **Resolved via `_redirects` (301):** 0
-- **External links (skipped from broken-check):** 671
-- **Other non-http (tel:/mailto:/anchor/etc.):** 2749
+- **External links (skipped from broken-check):** 673
+- **Other non-http (tel:/mailto:/anchor/etc.):** 2755
 
 ## Broken internal links
 
