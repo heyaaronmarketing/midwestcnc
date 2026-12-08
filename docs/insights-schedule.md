@@ -4,9 +4,9 @@
 
 ## Status
 
-- **Published:** 55
+- **Published:** 56
 - **Scheduled (not yet drafted):** 74
-- **Unscheduled backlog:** -53
+- **Unscheduled backlog:** -54
 - **Total planned across all pillars:** 76
 
 First scheduled date: `2026-06-02`. Last: `2027-02-11`.
@@ -143,7 +143,7 @@ First scheduled date: `2026-06-02`. Last: `2027-02-11`.
 - **Tue Nov 24** &mdash; *Way Covers Engineering* &mdash; [Z-Axis Covers: Gravity, Drag, and Design Choices](../src/content/insights/way-covers-engineering/z-axis-cover-design.md) ✓
 - **Thu Nov 26** &mdash; *Field Service & Logistics (Midwest)* &mdash; [North Platte and Western Nebraska: Longest-Haul Work](../src/content/insights/field-service-logistics/north-platte-regional-context.md) ✓
 
-### Week of Nov 30, 2026
+### Week of Nov 30, 2026 &mdash; *past*
 
 - **Tue Dec 1** &mdash; *Buying & Owning Used CNC* &mdash; [Retrofit ROI on Legacy Iron: When It Pencils](../src/content/insights/buying-owning-used-cnc/retrofit-roi-legacy-iron.md) ✓
 - **Thu Dec 3** &mdash; *Spindle Diagnostics & Repair Decisions* &mdash; [Belt-Driven vs. Integral-Motor Spindles: Failure Differences](../src/content/insights/spindle-diagnostics/belt-vs-integral-motor-spindles.md) ✓
@@ -165,7 +165,7 @@ First scheduled date: `2026-06-02`. Last: `2027-02-11`.
 
 ### Week of Dec 28, 2026
 
-- **Tue Dec 29** &mdash; *Way Covers Engineering* &mdash; [When Custom Fabrication Wins Over OEM](../src/content/insights/way-covers-engineering/custom-vs-oem-when-custom-wins.md)
+- **Tue Dec 29** &mdash; *Way Covers Engineering* &mdash; [When Custom Fabrication Wins Over OEM](../src/content/insights/way-covers-engineering/custom-vs-oem-when-custom-wins.md) ✓
 - **Thu Dec 31** &mdash; *Field Service & Logistics (Midwest)* &mdash; [Texas Freight Realities for CNC Service](../src/content/insights/field-service-logistics/texas-freight-realities.md)
 
 ### Week of Jan 4, 2027
@@ -243,7 +243,7 @@ _11 published &middot; 4 scheduled &middot; 0 unscheduled (of 15 total)._
 
 ### Way Covers Engineering
 
-_10 published &middot; 5 scheduled &middot; 0 unscheduled (of 15 total)._
+_11 published &middot; 4 scheduled &middot; 0 unscheduled (of 15 total)._
 
 - ✓ **2026-06-23** &mdash; ~~Measuring for Way Cover Replacement: The Field Method~~ (published)
 - ✓ **2026-07-23** &mdash; ~~Pallet-Changer Interface Sealing: A Particular Challenge~~ (published)
@@ -255,9 +255,9 @@ _10 published &middot; 5 scheduled &middot; 0 unscheduled (of 15 total)._
 - ✓ **2026-11-05** &mdash; ~~The Hidden Cost of Running with Damaged Covers~~ (published)
 - ✓ **2026-11-24** &mdash; ~~Z-Axis Covers: Gravity, Drag, and Design Choices~~ (published)
 - ✓ **2026-12-10** &mdash; ~~Field Measurement Checklist for Cover Replacement~~ (published)
+- ✓ **2026-12-29** &mdash; ~~When Custom Fabrication Wins Over OEM~~ (published)
 - ◯ `2026-06-04` &mdash; Telescoping Steel vs. Bellows vs. Roll-Up: When Each Wins
 - ◯ `2026-07-07` &mdash; OEM-Spec vs. Custom Way Covers: Cost and Lead Time
-- ◯ `2026-12-29` &mdash; When Custom Fabrication Wins Over OEM
 - ◯ `2027-01-14` &mdash; Cover Retrofit on Legacy Iron: Feasibility
 - ◯ `2027-02-02` &mdash; Multi-Axis Cover Sets on Multitasking Machines
 
