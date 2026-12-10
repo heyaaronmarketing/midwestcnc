@@ -4,9 +4,9 @@
 
 ## Status
 
-- **Published:** 56
+- **Published:** 57
 - **Scheduled (not yet drafted):** 74
-- **Unscheduled backlog:** -54
+- **Unscheduled backlog:** -55
 - **Total planned across all pillars:** 76
 
 First scheduled date: `2026-06-02`. Last: `2027-02-11`.
@@ -166,7 +166,7 @@ First scheduled date: `2026-06-02`. Last: `2027-02-11`.
 ### Week of Dec 28, 2026
 
 - **Tue Dec 29** &mdash; *Way Covers Engineering* &mdash; [When Custom Fabrication Wins Over OEM](../src/content/insights/way-covers-engineering/custom-vs-oem-when-custom-wins.md) ✓
-- **Thu Dec 31** &mdash; *Field Service & Logistics (Midwest)* &mdash; [Texas Freight Realities for CNC Service](../src/content/insights/field-service-logistics/texas-freight-realities.md)
+- **Thu Dec 31** &mdash; *Field Service & Logistics (Midwest)* &mdash; [Texas Freight Realities for CNC Service](../src/content/insights/field-service-logistics/texas-freight-realities.md) ✓
 
 ### Week of Jan 4, 2027
 
@@ -263,7 +263,7 @@ _11 published &middot; 4 scheduled &middot; 0 unscheduled (of 15 total)._
 
 ### Field Service & Logistics (Midwest)
 
-_10 published &middot; 5 scheduled &middot; 0 unscheduled (of 15 total)._
+_11 published &middot; 4 scheduled &middot; 0 unscheduled (of 15 total)._
 
 - ✓ **2026-06-09** &mdash; ~~The 4-Hour Drive Radius: What Iowa Shops Get~~ (published)
 - ✓ **2026-07-09** &mdash; ~~Multi-State Spindle Logistics: Shipping from Texas~~ (published)
@@ -275,9 +275,9 @@ _10 published &middot; 5 scheduled &middot; 0 unscheduled (of 15 total)._
 - ✓ **2026-11-10** &mdash; ~~When Your Shop's Lift Is the Bottleneck~~ (published)
 - ✓ **2026-11-26** &mdash; ~~North Platte and Western Nebraska: Longest-Haul Work~~ (published)
 - ✓ **2026-12-15** &mdash; ~~Greater Chicago: Wisconsin/Illinois Coordination~~ (published)
+- ✓ **2026-12-31** &mdash; ~~Texas Freight Realities for CNC Service~~ (published)
 - ◯ `2026-06-25` &mdash; Ship the Machine vs. On-Site Work: How We Decide
 - ◯ `2026-07-28` &mdash; Pre-Call Diagnostic: Questions That Save You Money
-- ◯ `2026-12-31` &mdash; Texas Freight Realities for CNC Service
 - ◯ `2027-01-19` &mdash; Service-Window Planning: Aligning with Your Shop
 - ◯ `2027-02-04` &mdash; Ag-Implement Freight-In Service: A Western Pattern
 
