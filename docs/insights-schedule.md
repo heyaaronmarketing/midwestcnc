@@ -4,9 +4,9 @@
 
 ## Status
 
-- **Published:** 57
+- **Published:** 58
 - **Scheduled (not yet drafted):** 74
-- **Unscheduled backlog:** -55
+- **Unscheduled backlog:** -56
 - **Total planned across all pillars:** 76
 
 First scheduled date: `2026-06-02`. Last: `2027-02-11`.
@@ -148,7 +148,7 @@ First scheduled date: `2026-06-02`. Last: `2027-02-11`.
 - **Tue Dec 1** &mdash; *Buying & Owning Used CNC* &mdash; [Retrofit ROI on Legacy Iron: When It Pencils](../src/content/insights/buying-owning-used-cnc/retrofit-roi-legacy-iron.md) ✓
 - **Thu Dec 3** &mdash; *Spindle Diagnostics & Repair Decisions* &mdash; [Belt-Driven vs. Integral-Motor Spindles: Failure Differences](../src/content/insights/spindle-diagnostics/belt-vs-integral-motor-spindles.md) ✓
 
-### Week of Dec 7, 2026
+### Week of Dec 7, 2026 &mdash; *past*
 
 - **Tue Dec 8** &mdash; *CNC Control Systems* &mdash; [Encoder Feedback Faults: Control or Mechanical?](../src/content/insights/cnc-control-systems/encoder-feedback-faults.md) ✓
 - **Thu Dec 10** &mdash; *Way Covers Engineering* &mdash; [Field Measurement Checklist for Cover Replacement](../src/content/insights/way-covers-engineering/field-measurement-checklist.md) ✓
@@ -170,7 +170,7 @@ First scheduled date: `2026-06-02`. Last: `2027-02-11`.
 
 ### Week of Jan 4, 2027
 
-- **Tue Jan 5** &mdash; *Buying & Owning Used CNC* &mdash; [Used Machine Inspection: Way and Ballscrew Red Flags](../src/content/insights/buying-owning-used-cnc/inspection-way-ballscrew-red-flags.md)
+- **Tue Jan 5** &mdash; *Buying & Owning Used CNC* &mdash; [Used Machine Inspection: Way and Ballscrew Red Flags](../src/content/insights/buying-owning-used-cnc/inspection-way-ballscrew-red-flags.md) ✓
 - **Thu Jan 7** &mdash; *Spindle Diagnostics & Repair Decisions* &mdash; [Spindle Balance: Why Your Replacement Tools Matter](../src/content/insights/spindle-diagnostics/spindle-balance-tooling-matters.md) ✓
 
 ### Week of Jan 11, 2027
@@ -283,7 +283,7 @@ _11 published &middot; 4 scheduled &middot; 0 unscheduled (of 15 total)._
 
 ### Buying & Owning Used CNC
 
-_8 published &middot; 7 scheduled &middot; 0 unscheduled (of 15 total)._
+_9 published &middot; 6 scheduled &middot; 0 unscheduled (of 15 total)._
 
 - ✓ **2026-07-30** &mdash; ~~Used DMG Mori: Identifying Post-Merger Machines~~ (published)
 - ✓ **2026-09-03** &mdash; ~~Used Okuma: OSP Era and Resale~~ (published)
@@ -293,11 +293,11 @@ _8 published &middot; 7 scheduled &middot; 0 unscheduled (of 15 total)._
 - ✓ **2026-11-12** &mdash; ~~Total Cost of Ownership: Used vs. New~~ (published)
 - ✓ **2026-12-01** &mdash; ~~Retrofit ROI on Legacy Iron: When It Pencils~~ (published)
 - ✓ **2026-12-17** &mdash; ~~Used Machine Inspection: Spindle Red Flags~~ (published)
+- ✓ **2027-01-05** &mdash; ~~Used Machine Inspection: Way and Ballscrew Red Flags~~ (published)
 - ◯ `2026-06-11` &mdash; Used VMC Inspection Checklist: What We Actually Check
 - ◯ `2026-06-30` &mdash; Used Mazak Buying Guide: Era-by-Era
 - ◯ `2026-07-14` &mdash; Used Haas Buying: Classic Control vs. NGC
 - ◯ `2026-08-18` &mdash; Used Doosan/Daewoo: Parts Continuity Across the Rename
-- ◯ `2027-01-05` &mdash; Used Machine Inspection: Way and Ballscrew Red Flags
 - ◯ `2027-01-21` &mdash; Used Machine Inspection: Control Red Flags
 - ◯ `2027-02-09` &mdash; Auctions vs. Broker vs. Private Sale: Buying Used CNC
 
