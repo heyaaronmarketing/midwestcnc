@@ -4,9 +4,9 @@
 
 ## Status
 
-- **Published:** 58
+- **Published:** 59
 - **Scheduled (not yet drafted):** 74
-- **Unscheduled backlog:** -56
+- **Unscheduled backlog:** -57
 - **Total planned across all pillars:** 76
 
 First scheduled date: `2026-06-02`. Last: `2027-02-11`.
@@ -153,7 +153,7 @@ First scheduled date: `2026-06-02`. Last: `2027-02-11`.
 - **Tue Dec 8** &mdash; *CNC Control Systems* &mdash; [Encoder Feedback Faults: Control or Mechanical?](../src/content/insights/cnc-control-systems/encoder-feedback-faults.md) ✓
 - **Thu Dec 10** &mdash; *Way Covers Engineering* &mdash; [Field Measurement Checklist for Cover Replacement](../src/content/insights/way-covers-engineering/field-measurement-checklist.md) ✓
 
-### Week of Dec 14, 2026
+### Week of Dec 14, 2026 &mdash; *past*
 
 - **Tue Dec 15** &mdash; *Field Service & Logistics (Midwest)* &mdash; [Greater Chicago: Wisconsin/Illinois Coordination](../src/content/insights/field-service-logistics/chicago-area-coordinations.md) ✓
 - **Thu Dec 17** &mdash; *Buying & Owning Used CNC* &mdash; [Used Machine Inspection: Spindle Red Flags](../src/content/insights/buying-owning-used-cnc/inspection-spindle-red-flags.md) ✓
@@ -175,7 +175,7 @@ First scheduled date: `2026-06-02`. Last: `2027-02-11`.
 
 ### Week of Jan 11, 2027
 
-- **Tue Jan 12** &mdash; *CNC Control Systems* &mdash; [Heidenhain iTNC 530 vs. TNC640: Real-World Differences](../src/content/insights/cnc-control-systems/heidenhain-itnc-vs-tnc640.md)
+- **Tue Jan 12** &mdash; *CNC Control Systems* &mdash; [Heidenhain iTNC 530 vs. TNC640: Real-World Differences](../src/content/insights/cnc-control-systems/heidenhain-itnc-vs-tnc640.md) ✓
 - **Thu Jan 14** &mdash; *Way Covers Engineering* &mdash; [Cover Retrofit on Legacy Iron: Feasibility](../src/content/insights/way-covers-engineering/cover-retrofit-legacy-iron.md)
 
 ### Week of Jan 18, 2027
@@ -223,7 +223,7 @@ _16 published &middot; 0 scheduled &middot; 0 unscheduled (of 16 total)._
 
 ### CNC Control Systems
 
-_11 published &middot; 4 scheduled &middot; 0 unscheduled (of 15 total)._
+_12 published &middot; 3 scheduled &middot; 0 unscheduled (of 15 total)._
 
 - ✓ **2026-06-02** &mdash; ~~Mazatrol Matrix vs. Smooth: When to Upgrade~~ (published)
 - ✓ **2026-06-18** &mdash; ~~Fanuc Alarm 401: Causes and Recovery~~ (published)
@@ -236,9 +236,9 @@ _11 published &middot; 4 scheduled &middot; 0 unscheduled (of 15 total)._
 - ✓ **2026-11-19** &mdash; ~~Fanuc Series 0 to 0i: Upgrade Reality~~ (published)
 - ✓ **2026-12-08** &mdash; ~~Encoder Feedback Faults: Control or Mechanical?~~ (published)
 - ✓ **2026-12-24** &mdash; ~~PLC Ladder Logic Faults in CNC Machines~~ (published)
+- ✓ **2027-01-12** &mdash; ~~Heidenhain iTNC 530 vs. TNC640: Real-World Differences~~ (published)
 - ◯ `2026-07-21` &mdash; Siemens 840D vs. 840Dsl: What's Different
 - ◯ `2026-08-06` &mdash; Okuma OSP-P200 to P300: Practical Impact
-- ◯ `2027-01-12` &mdash; Heidenhain iTNC 530 vs. TNC640: Real-World Differences
 - ◯ `2027-01-28` &mdash; Why Your Control May Be the Limiting Factor
 
 ### Way Covers Engineering
