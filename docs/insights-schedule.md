@@ -4,9 +4,9 @@
 
 ## Status
 
-- **Published:** 59
+- **Published:** 60
 - **Scheduled (not yet drafted):** 74
-- **Unscheduled backlog:** -57
+- **Unscheduled backlog:** -58
 - **Total planned across all pillars:** 76
 
 First scheduled date: `2026-06-02`. Last: `2027-02-11`.
@@ -176,7 +176,7 @@ First scheduled date: `2026-06-02`. Last: `2027-02-11`.
 ### Week of Jan 11, 2027
 
 - **Tue Jan 12** &mdash; *CNC Control Systems* &mdash; [Heidenhain iTNC 530 vs. TNC640: Real-World Differences](../src/content/insights/cnc-control-systems/heidenhain-itnc-vs-tnc640.md) ✓
-- **Thu Jan 14** &mdash; *Way Covers Engineering* &mdash; [Cover Retrofit on Legacy Iron: Feasibility](../src/content/insights/way-covers-engineering/cover-retrofit-legacy-iron.md)
+- **Thu Jan 14** &mdash; *Way Covers Engineering* &mdash; [Cover Retrofit on Legacy Iron: Feasibility](../src/content/insights/way-covers-engineering/cover-retrofit-legacy-iron.md) ✓
 
 ### Week of Jan 18, 2027
 
@@ -243,7 +243,7 @@ _12 published &middot; 3 scheduled &middot; 0 unscheduled (of 15 total)._
 
 ### Way Covers Engineering
 
-_11 published &middot; 4 scheduled &middot; 0 unscheduled (of 15 total)._
+_12 published &middot; 3 scheduled &middot; 0 unscheduled (of 15 total)._
 
 - ✓ **2026-06-23** &mdash; ~~Measuring for Way Cover Replacement: The Field Method~~ (published)
 - ✓ **2026-07-23** &mdash; ~~Pallet-Changer Interface Sealing: A Particular Challenge~~ (published)
@@ -256,9 +256,9 @@ _11 published &middot; 4 scheduled &middot; 0 unscheduled (of 15 total)._
 - ✓ **2026-11-24** &mdash; ~~Z-Axis Covers: Gravity, Drag, and Design Choices~~ (published)
 - ✓ **2026-12-10** &mdash; ~~Field Measurement Checklist for Cover Replacement~~ (published)
 - ✓ **2026-12-29** &mdash; ~~When Custom Fabrication Wins Over OEM~~ (published)
+- ✓ **2027-01-14** &mdash; ~~Cover Retrofit on Legacy Iron: Feasibility~~ (published)
 - ◯ `2026-06-04` &mdash; Telescoping Steel vs. Bellows vs. Roll-Up: When Each Wins
 - ◯ `2026-07-07` &mdash; OEM-Spec vs. Custom Way Covers: Cost and Lead Time
-- ◯ `2027-01-14` &mdash; Cover Retrofit on Legacy Iron: Feasibility
 - ◯ `2027-02-02` &mdash; Multi-Axis Cover Sets on Multitasking Machines
 
 ### Field Service & Logistics (Midwest)
