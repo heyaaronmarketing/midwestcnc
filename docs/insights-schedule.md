@@ -4,9 +4,9 @@
 
 ## Status
 
-- **Published:** 60
+- **Published:** 61
 - **Scheduled (not yet drafted):** 74
-- **Unscheduled backlog:** -58
+- **Unscheduled backlog:** -59
 - **Total planned across all pillars:** 76
 
 First scheduled date: `2026-06-02`. Last: `2027-02-11`.
@@ -158,7 +158,7 @@ First scheduled date: `2026-06-02`. Last: `2027-02-11`.
 - **Tue Dec 15** &mdash; *Field Service & Logistics (Midwest)* &mdash; [Greater Chicago: Wisconsin/Illinois Coordination](../src/content/insights/field-service-logistics/chicago-area-coordinations.md) ✓
 - **Thu Dec 17** &mdash; *Buying & Owning Used CNC* &mdash; [Used Machine Inspection: Spindle Red Flags](../src/content/insights/buying-owning-used-cnc/inspection-spindle-red-flags.md) ✓
 
-### Week of Dec 21, 2026
+### Week of Dec 21, 2026 &mdash; *past*
 
 - **Tue Dec 22** &mdash; *Spindle Diagnostics & Repair Decisions* &mdash; [Handheld Vibration Analysis for Shop Owners](../src/content/insights/spindle-diagnostics/vibration-analysis-handheld.md) ✓
 - **Thu Dec 24** &mdash; *CNC Control Systems* &mdash; [PLC Ladder Logic Faults in CNC Machines](../src/content/insights/cnc-control-systems/ladder-logic-faults.md) ✓
@@ -180,7 +180,7 @@ First scheduled date: `2026-06-02`. Last: `2027-02-11`.
 
 ### Week of Jan 18, 2027
 
-- **Tue Jan 19** &mdash; *Field Service & Logistics (Midwest)* &mdash; [Service-Window Planning: Aligning with Your Shop](../src/content/insights/field-service-logistics/service-window-planning.md)
+- **Tue Jan 19** &mdash; *Field Service & Logistics (Midwest)* &mdash; [Service-Window Planning: Aligning with Your Shop](../src/content/insights/field-service-logistics/service-window-planning.md) ✓
 - **Thu Jan 21** &mdash; *Buying & Owning Used CNC* &mdash; [Used Machine Inspection: Control Red Flags](../src/content/insights/buying-owning-used-cnc/inspection-control-red-flags.md)
 
 ### Week of Jan 25, 2027
@@ -263,7 +263,7 @@ _12 published &middot; 3 scheduled &middot; 0 unscheduled (of 15 total)._
 
 ### Field Service & Logistics (Midwest)
 
-_11 published &middot; 4 scheduled &middot; 0 unscheduled (of 15 total)._
+_12 published &middot; 3 scheduled &middot; 0 unscheduled (of 15 total)._
 
 - ✓ **2026-06-09** &mdash; ~~The 4-Hour Drive Radius: What Iowa Shops Get~~ (published)
 - ✓ **2026-07-09** &mdash; ~~Multi-State Spindle Logistics: Shipping from Texas~~ (published)
@@ -276,9 +276,9 @@ _11 published &middot; 4 scheduled &middot; 0 unscheduled (of 15 total)._
 - ✓ **2026-11-26** &mdash; ~~North Platte and Western Nebraska: Longest-Haul Work~~ (published)
 - ✓ **2026-12-15** &mdash; ~~Greater Chicago: Wisconsin/Illinois Coordination~~ (published)
 - ✓ **2026-12-31** &mdash; ~~Texas Freight Realities for CNC Service~~ (published)
+- ✓ **2027-01-19** &mdash; ~~Service-Window Planning: Aligning with Your Shop~~ (published)
 - ◯ `2026-06-25` &mdash; Ship the Machine vs. On-Site Work: How We Decide
 - ◯ `2026-07-28` &mdash; Pre-Call Diagnostic: Questions That Save You Money
-- ◯ `2027-01-19` &mdash; Service-Window Planning: Aligning with Your Shop
 - ◯ `2027-02-04` &mdash; Ag-Implement Freight-In Service: A Western Pattern
 
 ### Buying & Owning Used CNC
